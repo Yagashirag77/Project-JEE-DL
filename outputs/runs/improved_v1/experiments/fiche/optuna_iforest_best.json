@@ -1,0 +1,17 @@
+{
+  "n_estimators": 100,
+  "max_samples": 256,
+  "max_features": 0.9605663452110983,
+  "val_pr_auc": 0.03159542944603267,
+  "test_accuracy": 0.6670259676629103,
+  "test_precision": 0.03308714918759232,
+  "test_recall": 0.47257383966244726,
+  "test_f1": 0.06184428492545555,
+  "test_roc_auc": 0.5711686680076667,
+  "test_pr_auc": 0.027415555840236666,
+  "test_tn": 6695,
+  "test_fp": 3273,
+  "test_fn": 125,
+  "test_tp": 112,
+  "test_threshold": -0.061487584660627814
+}

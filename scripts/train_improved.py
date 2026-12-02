@@ -17,6 +17,7 @@ Usage : python scripts/train_improved.py [run_id]
 from __future__ import annotations
 
 import json
+import os
 import sys
 import time
 from pathlib import Path
@@ -48,8 +49,8 @@ for p in (RUN_DATA, MODELS, RESULTS, FIGURES):
     p.mkdir(parents=True, exist_ok=True)
 
 BIG_PATCH = 32
-MAX_EPOCHS = 40
-PATIENCE = 7
+MAX_EPOCHS = int(os.environ.get("OLV6_MAX_EPOCHS", 40))     # entraînement poussé : OLV6_MAX_EPOCHS=100 OLV6_PATIENCE=20
+PATIENCE = int(os.environ.get("OLV6_PATIENCE", 7))
 BATCH = 256
 N_SEEDS = 5
 TARGET_RECALL = 0.60

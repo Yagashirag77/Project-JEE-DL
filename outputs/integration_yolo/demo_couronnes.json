@@ -1,0 +1,32 @@
+{
+  "mention": "Test de fonctionnement sur une photo déjà vue (bande Validation) : pas une mesure de performance.",
+  "photo_entiere": {
+    "image": "DJI_0408.JPG",
+    "statut_compatibilite": "DOMAINE_VALIDE",
+    "gsd_cm": 1.673,
+    "tuiles": 108,
+    "couronnes_detectees": 111,
+    "couronnes_annotees": 105,
+    "annotees_retrouvees_iou50": 103,
+    "paires_iou_sup_0_5": 0,
+    "seuil": 0.3945100000000001,
+    "confiance_moyenne": 0.8279,
+    "duree_fastapi_s": 15.54,
+    "duree_totale_s": 19.9,
+    "export_csv_lignes": 111,
+    "apercu": "image/jpeg",
+    "export_geojson_statut": 409,
+    "historique": 1
+  },
+  "image_incompatible": {
+    "statut": "ECHEC",
+    "erreurType": "ECHELLE_INCOMPATIBLE",
+    "erreurMessage": "Service d'inférence (422) : {\"detail\":{\"code\":\"ECHELLE_INCOMPATIBLE\",\"message\":\"Résolution 50.0 cm/px (geotiff (transformation et CRS)) hors de la plage d'utilisation 1.3–2.3 cm/px : le modèle n'a pas vu de couronnes à cette échelle (aucun rééchantillonnage n'est appliqué).\",\"profil\":{\"fichier\":\"2019_WV2_RGB.tif\",\"taille_octets\":422074356,\"format\":\"TIFF\",\"codes\":[],\"avertissements\":[],\"largeur_px\":14462,\"hauteur_px\":9727,\"n_bandes\":3,\"dtype\":\"uint8\",\"crs\":\"EPSG:32633\",\"nodata\":null,\"interpretation\":[\"red\",\"green\",\"blue\"],\"descriptions\":[null,null,null],\"bandes_rgb\":[1,2,3],\"georeference\":true,\"gsd_cm\":50.0,\"source_gsd\":\"geotiff (transformation et CRS)\",\"bornes\":[706165.0,4508710.5,713396.0,4513574.0],\"bandes\":\"RGB\"}}}",
+    "nbCouronnes": null
+  },
+  "analyse_temporelle": {
+    "joignable": true,
+    "seuil_siamese": 0.718514084815979,
+    "nb_onnx": 5
+  }
+}

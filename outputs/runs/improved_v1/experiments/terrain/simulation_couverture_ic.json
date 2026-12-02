@@ -1,0 +1,7 @@
+{
+  "configuration": "controle 5 %, allocation score",
+  "tirages": 40,
+  "couverture_ic95_rappel": 1.0,
+  "largeur_moyenne_ic_rappel": 0.671441709654584,
+  "largeur_moyenne_ic_precision": 0.6838474882964496
+}

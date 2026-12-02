@@ -1,0 +1,49 @@
+{
+ "echelle": "3x3",
+ "convention_tuiles": "ligne_col",
+ "methode": "3 bandes contiguës le long de l'axe principal, quantiles 15/85 % des couronnes",
+ "tampon_m": 6.0,
+ "graine": 20261126,
+ "controle_projection": {
+  "paires": 45,
+  "dist_mediane_m_mediane": 0.87,
+  "part_inf_1m_mediane": 0.6
+ },
+ "paires_de_partitions_differentes_a_moins_du_tampon": 0,
+ "photos_sources_partagees_entre_partitions": 0,
+ "repartition": [
+  {
+   "split": "exclu_tampon",
+   "tuiles": 130,
+   "tuiles_sans_couronne": 7,
+   "couronnes": 2517.0,
+   "photos_sources": 31,
+   "blocs": 3
+  },
+  {
+   "split": "test",
+   "tuiles": 54,
+   "tuiles_sans_couronne": 11,
+   "couronnes": 505.0,
+   "photos_sources": 11,
+   "blocs": 1
+  },
+  {
+   "split": "train",
+   "tuiles": 181,
+   "tuiles_sans_couronne": 8,
+   "couronnes": 3559.0,
+   "photos_sources": 27,
+   "blocs": 1
+  },
+  {
+   "split": "val",
+   "tuiles": 49,
+   "tuiles_sans_couronne": 0,
+   "couronnes": 741.0,
+   "photos_sources": 8,
+   "blocs": 1
+  }
+ ],
+ "sha256_partition": "35717ea45cbe1ef8ec9de8980536b36bcdd65c383436b94ac7cfce4601ce66a4"
+}

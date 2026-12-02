@@ -1,0 +1,12 @@
+# Service d'inférence OliveSmart (FastAPI). S'ajoute aux dépendances de l'Étape 1 (requirements.txt racine) :
+# numpy, pandas, rasterio, geopandas, shapely, onnxruntime, torch (lecture du checkpoint pour vérifier seuil et normalisation).
+fastapi==0.115.14
+uvicorn==0.32.1
+pydantic>=2.7,<3
+# tests
+pytest>=8
+httpx>=0.27
+# démonstration bout en bout
+requests>=2.31
+# détection de couronnes (YOLO11n ONNX, scripts/couronnes_inference.py) : décodage JPEG et letterbox identiques à Ultralytics
+opencv-python>=4.8

@@ -1,0 +1,999 @@
+{
+ "profils": {
+  "oqds_2019|satellite_rgb": {
+   "chemin": "data/raw/repository/raster_data/2019_WV2_RGB.tif",
+   "format": "GTiff",
+   "taille_px": [
+    14462,
+    9727
+   ],
+   "n_bandes": 3,
+   "dtype": "uint8",
+   "nodata": null,
+   "georeference": true,
+   "crs": "EPSG:32633",
+   "crs_projete": true,
+   "resolution_native_m": 0.5,
+   "roles_bandes": [
+    "R",
+    "G",
+    "B"
+   ],
+   "source_roles": "colorinterp",
+   "radiometrie": "8 bits (produit d'affichage)",
+   "plage_valeurs_p2_p98": [
+    53.0,
+    255.0
+   ],
+   "part_nodata": 0.787,
+   "couleurs_distinctes_echantillon": 104308,
+   "exif": {},
+   "date": "2019",
+   "capteur": "WV2",
+   "type_detecte": "satellite_rgb",
+   "preuves": [
+    "capteur déclaré (absent des métadonnées) : WV2",
+    "date déclarée (absente des métadonnées) : 2019",
+    "géoréférencé (EPSG:32633), résolution native 0.5 m",
+    "résolution ≥ 30 cm : satellite (ou orthophoto aérienne dégradée)"
+   ],
+   "type_declare": "satellite_rgb",
+   "coherence_declaration": "confirmee",
+   "type_retenu": "satellite_rgb",
+   "plausibilite_spectrale": {
+    "statut": "non_verifiable",
+    "raison": "PIR absent : pas de contrôle spectral automatique"
+   }
+  },
+  "oqds_2021|satellite_rgb": {
+   "chemin": "data/raw/repository/raster_data/2021_WV2_RGB.tif",
+   "format": "GTiff",
+   "taille_px": [
+    14462,
+    9727
+   ],
+   "n_bandes": 3,
+   "dtype": "uint8",
+   "nodata": null,
+   "georeference": true,
+   "crs": "EPSG:32633",
+   "crs_projete": true,
+   "resolution_native_m": 0.5,
+   "roles_bandes": [
+    "R",
+    "G",
+    "B"
+   ],
+   "source_roles": "colorinterp",
+   "radiometrie": "8 bits (produit d'affichage)",
+   "plage_valeurs_p2_p98": [
+    52.0,
+    255.0
+   ],
+   "part_nodata": 0.794,
+   "couleurs_distinctes_echantillon": 115068,
+   "exif": {},
+   "date": "2021",
+   "capteur": "WV2",
+   "type_detecte": "satellite_rgb",
+   "preuves": [
+    "capteur déclaré (absent des métadonnées) : WV2",
+    "date déclarée (absente des métadonnées) : 2021",
+    "géoréférencé (EPSG:32633), résolution native 0.5 m",
+    "résolution ≥ 30 cm : satellite (ou orthophoto aérienne dégradée)"
+   ],
+   "type_declare": "satellite_rgb",
+   "coherence_declaration": "confirmee",
+   "type_retenu": "satellite_rgb",
+   "plausibilite_spectrale": {
+    "statut": "non_verifiable",
+    "raison": "PIR absent : pas de contrôle spectral automatique"
+   }
+  },
+  "fbs_drone|drone_orthomosaique_multispectrale": {
+   "chemin": "donnees_maroc/extrait/olea_pred/FBS images/fbs_drone_sr.tif",
+   "format": "GTiff",
+   "taille_px": [
+    11283,
+    16196
+   ],
+   "n_bandes": 5,
+   "dtype": "float32",
+   "nodata": "nan",
+   "georeference": true,
+   "crs": "EPSG:26191",
+   "crs_projete": true,
+   "resolution_native_m": 0.0226,
+   "roles_bandes": [
+    "B",
+    "G",
+    "R",
+    "RE",
+    "NIR"
+   ],
+   "source_roles": "descriptions",
+   "radiometrie": "réflectance flottante (0-1)",
+   "plage_valeurs_p2_p98": [
+    0.0,
+    0.5884
+   ],
+   "part_nodata": 0.0,
+   "couleurs_distinctes_echantillon": null,
+   "exif": {},
+   "date": null,
+   "capteur": "drone MicaSense?",
+   "type_detecte": "drone_orthomosaique_multispectrale",
+   "preuves": [
+    "capteur déclaré (absent des métadonnées) : drone MicaSense?",
+    "géoréférencé (EPSG:26191), résolution native 0.0226 m",
+    "résolution ≤ 15 cm : hors de portée des satellites civils, donc drone (ou avion très bas)",
+    "bandes ['B', 'G', 'R', 'RE', 'NIR'] (descriptions)"
+   ],
+   "type_declare": "drone_orthomosaique_multispectrale",
+   "coherence_declaration": "confirmee",
+   "type_retenu": "drone_orthomosaique_multispectrale",
+   "plausibilite_spectrale": {
+    "ndvi_vegetation": 0.596,
+    "ndvi_sol": -0.25,
+    "vegetation_B_G_R_NIR": [
+     0.269,
+     0.232,
+     0.1119,
+     0.4315
+    ],
+    "sol_B_G_R_NIR": [
+     0.4008,
+     0.3648,
+     0.3752,
+     0.2263
+    ],
+    "anomalies": [
+     "Bleu > Vert sur la végétation",
+     "PIR < Rouge sur le sol nu (NDVI négatif)"
+    ],
+    "statut": "a_confirmer"
+   }
+  },
+  "fbs_mn6|satellite_multispectrale": {
+   "chemin": "donnees_maroc/extrait/olea_pred/FBS images/fbs_m6_sr.tif",
+   "format": "GTiff",
+   "taille_px": [
+    462,
+    616
+   ],
+   "n_bandes": 4,
+   "dtype": "float32",
+   "nodata": "nan",
+   "georeference": true,
+   "crs": "EPSG:26191",
+   "crs_projete": true,
+   "resolution_native_m": 0.5065,
+   "roles_bandes": [
+    "B",
+    "G",
+    "R",
+    "NIR"
+   ],
+   "source_roles": "descriptions",
+   "radiometrie": "réflectance flottante (0-1)",
+   "plage_valeurs_p2_p98": [
+    0.0684,
+    0.3599
+   ],
+   "part_nodata": 0.663,
+   "couleurs_distinctes_echantillon": null,
+   "exif": {},
+   "date": null,
+   "capteur": "Mohammed VI",
+   "type_detecte": "satellite_multispectrale",
+   "preuves": [
+    "capteur déclaré (absent des métadonnées) : Mohammed VI",
+    "géoréférencé (EPSG:26191), résolution native 0.5065 m",
+    "résolution ≥ 30 cm : satellite (ou orthophoto aérienne dégradée)",
+    "bandes ['B', 'G', 'R', 'NIR'] (descriptions)"
+   ],
+   "type_declare": "satellite_multispectrale",
+   "coherence_declaration": "confirmee",
+   "type_retenu": "satellite_multispectrale",
+   "plausibilite_spectrale": {
+    "ndvi_vegetation": 0.442,
+    "ndvi_sol": 0.234,
+    "vegetation_B_G_R_NIR": [
+     0.1454,
+     0.129,
+     0.1343,
+     0.3468
+    ],
+    "sol_B_G_R_NIR": [
+     0.1227,
+     0.1113,
+     0.1201,
+     0.2002
+    ],
+    "anomalies": [
+     "Bleu > Vert sur la végétation"
+    ],
+    "statut": "a_confirmer"
+   }
+  },
+  "stt_mn6|satellite_multispectrale": {
+   "chemin": "donnees_maroc/extrait/satellite_drone/OLEA_PRED_scripts/rast/stt_m6_sr.tif",
+   "format": "GTiff",
+   "taille_px": [
+    620,
+    504
+   ],
+   "n_bandes": 4,
+   "dtype": "float32",
+   "nodata": "nan",
+   "georeference": true,
+   "crs": "EPSG:26191",
+   "crs_projete": true,
+   "resolution_native_m": 0.5127,
+   "roles_bandes": [
+    "B",
+    "G",
+    "R",
+    "NIR"
+   ],
+   "source_roles": "descriptions",
+   "radiometrie": "réflectance flottante (0-1)",
+   "plage_valeurs_p2_p98": [
+    0.0771,
+    0.3135
+   ],
+   "part_nodata": 0.124,
+   "couleurs_distinctes_echantillon": null,
+   "exif": {},
+   "date": "2023-b",
+   "capteur": "Mohammed VI",
+   "type_detecte": "satellite_multispectrale",
+   "preuves": [
+    "capteur déclaré (absent des métadonnées) : Mohammed VI",
+    "date déclarée (absente des métadonnées) : 2023-b",
+    "géoréférencé (EPSG:26191), résolution native 0.5127 m",
+    "résolution ≥ 30 cm : satellite (ou orthophoto aérienne dégradée)",
+    "bandes ['B', 'G', 'R', 'NIR'] (descriptions)"
+   ],
+   "type_declare": "satellite_multispectrale",
+   "coherence_declaration": "confirmee",
+   "type_retenu": "satellite_multispectrale",
+   "plausibilite_spectrale": {
+    "ndvi_vegetation": 0.32,
+    "ndvi_sol": 0.142,
+    "vegetation_B_G_R_NIR": [
+     0.1159,
+     0.1338,
+     0.1502,
+     0.2922
+    ],
+    "sol_B_G_R_NIR": [
+     0.1111,
+     0.1219,
+     0.1361,
+     0.1819
+    ],
+    "anomalies": [],
+    "statut": "plausible"
+   }
+  },
+  "stt_drone|drone_orthomosaique_multispectrale": {
+   "chemin": "donnees_maroc/extrait/satellite_drone/OLEA_PRED_scripts/rast/stt_drone_sr.tif",
+   "format": "GTiff",
+   "taille_px": [
+    14620,
+    11676
+   ],
+   "n_bandes": 5,
+   "dtype": "float32",
+   "nodata": "nan",
+   "georeference": true,
+   "crs": "EPSG:26191",
+   "crs_projete": true,
+   "resolution_native_m": 0.0221,
+   "roles_bandes": [
+    "B",
+    "G",
+    "R",
+    "RE",
+    "NIR"
+   ],
+   "source_roles": "descriptions",
+   "radiometrie": "réflectance flottante (0-1)",
+   "plage_valeurs_p2_p98": [
+    0.022,
+    0.6962
+   ],
+   "part_nodata": 0.151,
+   "couleurs_distinctes_echantillon": null,
+   "exif": {},
+   "date": "2023-b",
+   "capteur": "drone",
+   "type_detecte": "drone_orthomosaique_multispectrale",
+   "preuves": [
+    "capteur déclaré (absent des métadonnées) : drone",
+    "date déclarée (absente des métadonnées) : 2023-b",
+    "géoréférencé (EPSG:26191), résolution native 0.0221 m",
+    "résolution ≤ 15 cm : hors de portée des satellites civils, donc drone (ou avion très bas)",
+    "bandes ['B', 'G', 'R', 'RE', 'NIR'] (descriptions)"
+   ],
+   "type_declare": "drone_orthomosaique_multispectrale",
+   "coherence_declaration": "confirmee",
+   "type_retenu": "drone_orthomosaique_multispectrale",
+   "plausibilite_spectrale": {
+    "ndvi_vegetation": 0.55,
+    "ndvi_sol": -0.277,
+    "vegetation_B_G_R_NIR": [
+     0.1707,
+     0.1432,
+     0.0902,
+     0.305
+    ],
+    "sol_B_G_R_NIR": [
+     0.252,
+     0.2315,
+     0.2763,
+     0.1543
+    ],
+    "anomalies": [
+     "Bleu > Vert sur la végétation",
+     "PIR < Rouge sur le sol nu (NDVI négatif)"
+    ],
+    "statut": "a_confirmer"
+   }
+  },
+  "dji_brute|None": {
+   "chemin": "data/crownsdb/OliveTreeCrownsDb A High-Resolution UAV Dataset for Detection and Segmentation in Agricultural Computer Vision/OliveTreeCrownsDb/1x1/Images/DJI_0364.JPG",
+   "format": "MPO",
+   "taille_px": [
+    5472,
+    3648
+   ],
+   "n_bandes": 3,
+   "dtype": "uint8",
+   "nodata": null,
+   "georeference": false,
+   "crs": null,
+   "crs_projete": null,
+   "resolution_native_m": 0.0167,
+   "roles_bandes": [
+    "R",
+    "G",
+    "B"
+   ],
+   "source_roles": "mode PIL RGB",
+   "radiometrie": "8 bits (photo)",
+   "plage_valeurs_p2_p98": [],
+   "part_nodata": null,
+   "couleurs_distinctes_echantillon": null,
+   "exif": {
+    "Make": "DJI",
+    "Model": "FC6310R",
+    "DateTime": "2021:04:27 16:00:07",
+    "Software": "v01.09.1755",
+    "GPS": "présent",
+    "RelativeAltitude": "+61.07",
+    "GimbalPitchDegree": "-90.00",
+    "FlightYawDegree": "-59.00",
+    "RtkFlag": "50",
+    "GpsLatitude": "33.88749922",
+    "GpsLongtitude": "-5.42209932"
+   },
+   "date": "2021:04:27 16:00:07",
+   "capteur": "DJI FC6310R",
+   "type_detecte": "drone_image_brute",
+   "preuves": [
+    "EXIF/XMP de vol : DJI FC6310R, altitude relative +61.07 m, tangage nacelle -90.00°",
+    "GSD nadir estimé 1.67 cm (non orthorectifiée)"
+   ],
+   "type_declare": null,
+   "coherence_declaration": "non_declare",
+   "type_retenu": "drone_image_brute",
+   "plausibilite_spectrale": {}
+  },
+  "dji_brute|photo_feuille_branche": {
+   "chemin": "data/crownsdb/OliveTreeCrownsDb A High-Resolution UAV Dataset for Detection and Segmentation in Agricultural Computer Vision/OliveTreeCrownsDb/1x1/Images/DJI_0364.JPG",
+   "format": "MPO",
+   "taille_px": [
+    5472,
+    3648
+   ],
+   "n_bandes": 3,
+   "dtype": "uint8",
+   "nodata": null,
+   "georeference": false,
+   "crs": null,
+   "crs_projete": null,
+   "resolution_native_m": 0.0167,
+   "roles_bandes": [
+    "R",
+    "G",
+    "B"
+   ],
+   "source_roles": "mode PIL RGB",
+   "radiometrie": "8 bits (photo)",
+   "plage_valeurs_p2_p98": [],
+   "part_nodata": null,
+   "couleurs_distinctes_echantillon": null,
+   "exif": {
+    "Make": "DJI",
+    "Model": "FC6310R",
+    "DateTime": "2021:04:27 16:00:07",
+    "Software": "v01.09.1755",
+    "GPS": "présent",
+    "RelativeAltitude": "+61.07",
+    "GimbalPitchDegree": "-90.00",
+    "FlightYawDegree": "-59.00",
+    "RtkFlag": "50",
+    "GpsLatitude": "33.88749922",
+    "GpsLongtitude": "-5.42209932"
+   },
+   "date": "2021:04:27 16:00:07",
+   "capteur": "DJI FC6310R",
+   "type_detecte": "drone_image_brute",
+   "preuves": [
+    "EXIF/XMP de vol : DJI FC6310R, altitude relative +61.07 m, tangage nacelle -90.00°",
+    "GSD nadir estimé 1.67 cm (non orthorectifiée)",
+    "CONTRADICTION : déclaré « photo_feuille_branche », détecté « drone_image_brute »"
+   ],
+   "type_declare": "photo_feuille_branche",
+   "coherence_declaration": "contradictoire",
+   "type_retenu": "inconnu",
+   "plausibilite_spectrale": {}
+  },
+  "tuile_jpg|photo_sol_arbre": {
+   "chemin": "data/crownsdb/OliveTreeCrownsDb A High-Resolution UAV Dataset for Detection and Segmentation in Agricultural Computer Vision/OliveTreeCrownsDb/3x3/Images/DJI_0364_3x3_0_0.jpg",
+   "format": "JPEG",
+   "taille_px": [
+    1824,
+    1216
+   ],
+   "n_bandes": 3,
+   "dtype": "uint8",
+   "nodata": null,
+   "georeference": false,
+   "crs": null,
+   "crs_projete": null,
+   "resolution_native_m": null,
+   "roles_bandes": [
+    "R",
+    "G",
+    "B"
+   ],
+   "source_roles": "mode PIL RGB",
+   "radiometrie": "8 bits (photo)",
+   "plage_valeurs_p2_p98": [],
+   "part_nodata": null,
+   "couleurs_distinctes_echantillon": null,
+   "exif": {},
+   "date": null,
+   "capteur": null,
+   "type_detecte": "photo_non_georeferencee",
+   "preuves": [
+    "aucune géoréférence ni métadonnée de vol : arbre entier ou feuille non distinguables sans modèle de scène"
+   ],
+   "type_declare": "photo_sol_arbre",
+   "coherence_declaration": "non_verifiable",
+   "type_retenu": "photo_sol_arbre",
+   "plausibilite_spectrale": {}
+  },
+  "rendu_mnt|satellite_rgb": {
+   "chemin": "data/crownsdb/OliveTreeCrownsDb A High-Resolution UAV Dataset for Detection and Segmentation in Agricultural Computer Vision/OliveTreeCrownsDb/Other File/DEM_Meknas.tif",
+   "format": "GTiff",
+   "taille_px": [
+    2001,
+    2011
+   ],
+   "n_bandes": 3,
+   "dtype": "uint8",
+   "nodata": null,
+   "georeference": true,
+   "crs": "EPSG:4326",
+   "crs_projete": false,
+   "resolution_native_m": 0.1424,
+   "roles_bandes": [
+    "R",
+    "G",
+    "B"
+   ],
+   "source_roles": "descriptions",
+   "radiometrie": "8 bits (produit d'affichage)",
+   "plage_valeurs_p2_p98": [
+    50.0,
+    222.0
+   ],
+   "part_nodata": 0.484,
+   "couleurs_distinctes_echantillon": 1568,
+   "exif": {},
+   "date": null,
+   "capteur": null,
+   "type_detecte": "rendu_cartographique",
+   "preuves": [
+    "géoréférencé (EPSG:4326), résolution native 0.1424 m",
+    "seulement 1568 couleurs distinctes sur l'échantillon (palette)",
+    "nom de fichier évocateur d'un produit dérivé (« DEM_Meknas.tif »)",
+    "CONTRADICTION : déclaré « satellite_rgb », détecté « rendu_cartographique »"
+   ],
+   "type_declare": "satellite_rgb",
+   "coherence_declaration": "contradictoire",
+   "type_retenu": "inconnu",
+   "plausibilite_spectrale": {
+    "statut": "non_verifiable",
+    "raison": "PIR absent : pas de contrôle spectral automatique"
+   }
+  },
+  "oqds_2019|drone_orthomosaique_rgb": {
+   "chemin": "data/raw/repository/raster_data/2019_WV2_RGB.tif",
+   "format": "GTiff",
+   "taille_px": [
+    14462,
+    9727
+   ],
+   "n_bandes": 3,
+   "dtype": "uint8",
+   "nodata": null,
+   "georeference": true,
+   "crs": "EPSG:32633",
+   "crs_projete": true,
+   "resolution_native_m": 0.5,
+   "roles_bandes": [
+    "R",
+    "G",
+    "B"
+   ],
+   "source_roles": "colorinterp",
+   "radiometrie": "8 bits (produit d'affichage)",
+   "plage_valeurs_p2_p98": [
+    53.0,
+    255.0
+   ],
+   "part_nodata": 0.787,
+   "couleurs_distinctes_echantillon": 104308,
+   "exif": {},
+   "date": null,
+   "capteur": null,
+   "type_detecte": "satellite_rgb",
+   "preuves": [
+    "géoréférencé (EPSG:32633), résolution native 0.5 m",
+    "résolution ≥ 30 cm : satellite (ou orthophoto aérienne dégradée)",
+    "CONTRADICTION : déclaré « drone_orthomosaique_rgb », détecté « satellite_rgb »"
+   ],
+   "type_declare": "drone_orthomosaique_rgb",
+   "coherence_declaration": "contradictoire",
+   "type_retenu": "inconnu",
+   "plausibilite_spectrale": {
+    "statut": "non_verifiable",
+    "raison": "PIR absent : pas de contrôle spectral automatique"
+   }
+  }
+ },
+ "scenarios": [
+  {
+   "scenario": "OQDS 2019 → 2021 (référence d'entraînement)",
+   "fichiers": [
+    "data/raw/repository/raster_data/2019_WV2_RGB.tif",
+    "data/raw/repository/raster_data/2021_WV2_RGB.tif"
+   ],
+   "types_declares": [
+    "satellite_rgb",
+    "satellite_rgb"
+   ],
+   "types_detectes": [
+    "satellite_rgb",
+    "satellite_rgb"
+   ],
+   "coherence": [
+    "confirmee",
+    "confirmee"
+   ],
+   "route": "SIAMESE_V2_DOMAINE",
+   "pretraitements": [],
+   "avertissements": [],
+   "motifs": [],
+   "controles": [
+    {
+     "C0_type": "ok",
+     "C1_georeference": "ok",
+     "C2_bandes_rgb": "ok",
+     "C3_resolution": "ok",
+     "C4_radiometrie": "ok",
+     "C5_couverture": "ok",
+     "C6_declaration": "ok",
+     "C7_plausibilite_spectrale": "non_verifiable"
+    },
+    {
+     "C0_type": "ok",
+     "C1_georeference": "ok",
+     "C2_bandes_rgb": "ok",
+     "C3_resolution": "ok",
+     "C4_radiometrie": "ok",
+     "C5_couverture": "ok",
+     "C6_declaration": "ok",
+     "C7_plausibilite_spectrale": "non_verifiable"
+    }
+   ],
+   "paire": {
+    "P1_meme_type": "ok",
+    "P2_meme_capteur": "ok",
+    "P3_resolutions_proches": "ok",
+    "P4_meme_radiometrie": "ok",
+    "P5_dates_connues": "ok"
+   }
+  },
+  {
+   "scenario": "FBS : drone 2023 seul",
+   "fichiers": [
+    "donnees_maroc/extrait/olea_pred/FBS images/fbs_drone_sr.tif"
+   ],
+   "types_declares": [
+    "drone_orthomosaique_multispectrale"
+   ],
+   "types_detectes": [
+    "drone_orthomosaique_multispectrale"
+   ],
+   "coherence": [
+    "confirmee"
+   ],
+   "route": "MODELE_SPECIALISE_NECESSAIRE",
+   "modele_requis": "le Siamese v2 compare deux dates ; aucune analyse mono-date validée",
+   "motifs": [
+    "une seule image fournie"
+   ],
+   "controles": [
+    {
+     "C0_type": "a_pretraiter",
+     "C1_georeference": "ok",
+     "C2_bandes_rgb": "a_pretraiter",
+     "C3_resolution": "a_pretraiter",
+     "C4_radiometrie": "a_pretraiter",
+     "C5_couverture": "ok",
+     "C6_declaration": "ok",
+     "C7_plausibilite_spectrale": "a_confirmer"
+    }
+   ],
+   "paire": {}
+  },
+  {
+   "scenario": "FBS : drone → MN6 (changement de capteur)",
+   "fichiers": [
+    "donnees_maroc/extrait/olea_pred/FBS images/fbs_drone_sr.tif",
+    "donnees_maroc/extrait/olea_pred/FBS images/fbs_m6_sr.tif"
+   ],
+   "types_declares": [
+    "drone_orthomosaique_multispectrale",
+    "satellite_multispectrale"
+   ],
+   "types_detectes": [
+    "drone_orthomosaique_multispectrale",
+    "satellite_multispectrale"
+   ],
+   "coherence": [
+    "confirmee",
+    "confirmee"
+   ],
+   "route": "REJET",
+   "modele_requis": null,
+   "motifs": [
+    "paire P1_meme_type : bloquant",
+    "paire P2_meme_capteur : bloquant",
+    "paire P3_resolutions_proches : bloquant"
+   ],
+   "controles": [
+    {
+     "C0_type": "a_pretraiter",
+     "C1_georeference": "ok",
+     "C2_bandes_rgb": "a_pretraiter",
+     "C3_resolution": "a_pretraiter",
+     "C4_radiometrie": "a_pretraiter",
+     "C5_couverture": "ok",
+     "C6_declaration": "ok",
+     "C7_plausibilite_spectrale": "a_confirmer"
+    },
+    {
+     "C0_type": "ok",
+     "C1_georeference": "ok",
+     "C2_bandes_rgb": "a_pretraiter",
+     "C3_resolution": "ok",
+     "C4_radiometrie": "a_pretraiter",
+     "C5_couverture": "ok",
+     "C6_declaration": "ok",
+     "C7_plausibilite_spectrale": "a_confirmer"
+    }
+   ],
+   "paire": {
+    "P1_meme_type": "bloquant",
+    "P2_meme_capteur": "bloquant",
+    "P3_resolutions_proches": "bloquant",
+    "P4_meme_radiometrie": "ok",
+    "P5_dates_connues": "non_verifiable"
+   }
+  },
+  {
+   "scenario": "Settat : MN6 → MN6 (paire hypothétique : même fichier aux deux dates)",
+   "fichiers": [
+    "donnees_maroc/extrait/satellite_drone/OLEA_PRED_scripts/rast/stt_m6_sr.tif",
+    "donnees_maroc/extrait/satellite_drone/OLEA_PRED_scripts/rast/stt_m6_sr.tif"
+   ],
+   "types_declares": [
+    "satellite_multispectrale",
+    "satellite_multispectrale"
+   ],
+   "types_detectes": [
+    "satellite_multispectrale",
+    "satellite_multispectrale"
+   ],
+   "coherence": [
+    "confirmee",
+    "confirmee"
+   ],
+   "route": "SIAMESE_V2_EXPLORATOIRE",
+   "pretraitements": [
+    "image 1 C2_bandes_rgb",
+    "image 1 C4_radiometrie",
+    "image 2 C2_bandes_rgb",
+    "image 2 C4_radiometrie"
+   ],
+   "avertissements": [],
+   "motifs": [
+    "hors domaine de validation (WorldView-2 RGB 8 bits, 0,5 m natif (OQDS, Pouilles)) : image 1 C2_bandes_rgb, image 1 C4_radiometrie, image 2 C2_bandes_rgb, image 2 C4_radiometrie"
+   ],
+   "controles": [
+    {
+     "C0_type": "ok",
+     "C1_georeference": "ok",
+     "C2_bandes_rgb": "a_pretraiter",
+     "C3_resolution": "ok",
+     "C4_radiometrie": "a_pretraiter",
+     "C5_couverture": "ok",
+     "C6_declaration": "ok",
+     "C7_plausibilite_spectrale": "ok"
+    },
+    {
+     "C0_type": "ok",
+     "C1_georeference": "ok",
+     "C2_bandes_rgb": "a_pretraiter",
+     "C3_resolution": "ok",
+     "C4_radiometrie": "a_pretraiter",
+     "C5_couverture": "ok",
+     "C6_declaration": "ok",
+     "C7_plausibilite_spectrale": "ok"
+    }
+   ],
+   "paire": {
+    "P1_meme_type": "ok",
+    "P2_meme_capteur": "ok",
+    "P3_resolutions_proches": "ok",
+    "P4_meme_radiometrie": "ok",
+    "P5_dates_connues": "ok"
+   }
+  },
+  {
+   "scenario": "Settat : drone → drone (paire hypothétique : même fichier aux deux dates)",
+   "fichiers": [
+    "donnees_maroc/extrait/satellite_drone/OLEA_PRED_scripts/rast/stt_drone_sr.tif",
+    "donnees_maroc/extrait/satellite_drone/OLEA_PRED_scripts/rast/stt_drone_sr.tif"
+   ],
+   "types_declares": [
+    "drone_orthomosaique_multispectrale",
+    "drone_orthomosaique_multispectrale"
+   ],
+   "types_detectes": [
+    "drone_orthomosaique_multispectrale",
+    "drone_orthomosaique_multispectrale"
+   ],
+   "coherence": [
+    "confirmee",
+    "confirmee"
+   ],
+   "route": "SIAMESE_V2_EXPLORATOIRE",
+   "pretraitements": [
+    "image 1 C0_type",
+    "image 1 C2_bandes_rgb",
+    "image 1 C3_resolution",
+    "image 1 C4_radiometrie",
+    "image 2 C0_type",
+    "image 2 C2_bandes_rgb",
+    "image 2 C3_resolution",
+    "image 2 C4_radiometrie"
+   ],
+   "avertissements": [
+    "image 1 : bandes à confirmer (Bleu > Vert sur la végétation, PIR < Rouge sur le sol nu (NDVI négatif))",
+    "image 2 : bandes à confirmer (Bleu > Vert sur la végétation, PIR < Rouge sur le sol nu (NDVI négatif))"
+   ],
+   "motifs": [
+    "hors domaine de validation (WorldView-2 RGB 8 bits, 0,5 m natif (OQDS, Pouilles)) : image 1 C0_type, image 1 C2_bandes_rgb, image 1 C3_resolution, image 1 C4_radiometrie, image 2 C0_type, image 2 C2_bandes_rgb, image 2 C3_resolution, image 2 C4_radiometrie"
+   ],
+   "controles": [
+    {
+     "C0_type": "a_pretraiter",
+     "C1_georeference": "ok",
+     "C2_bandes_rgb": "a_pretraiter",
+     "C3_resolution": "a_pretraiter",
+     "C4_radiometrie": "a_pretraiter",
+     "C5_couverture": "ok",
+     "C6_declaration": "ok",
+     "C7_plausibilite_spectrale": "a_confirmer"
+    },
+    {
+     "C0_type": "a_pretraiter",
+     "C1_georeference": "ok",
+     "C2_bandes_rgb": "a_pretraiter",
+     "C3_resolution": "a_pretraiter",
+     "C4_radiometrie": "a_pretraiter",
+     "C5_couverture": "ok",
+     "C6_declaration": "ok",
+     "C7_plausibilite_spectrale": "a_confirmer"
+    }
+   ],
+   "paire": {
+    "P1_meme_type": "ok",
+    "P2_meme_capteur": "ok",
+    "P3_resolutions_proches": "ok",
+    "P4_meme_radiometrie": "ok",
+    "P5_dates_connues": "ok"
+   }
+  },
+  {
+   "scenario": "Photo DJI brute, sans déclaration",
+   "fichiers": [
+    "data/crownsdb/OliveTreeCrownsDb A High-Resolution UAV Dataset for Detection and Segmentation in Agricultural Computer Vision/OliveTreeCrownsDb/1x1/Images/DJI_0364.JPG"
+   ],
+   "types_declares": [
+    null
+   ],
+   "types_detectes": [
+    "drone_image_brute"
+   ],
+   "coherence": [
+    "non_declare"
+   ],
+   "route": "MODELE_SPECIALISE_NECESSAIRE",
+   "modele_requis": "photogrammétrie (orthomosaïque) préalable, ou modèle photo drone",
+   "motifs": [
+    "DJI_0364.JPG : type drone_image_brute"
+   ],
+   "controles": [
+    {
+     "C0_type": "bloquant",
+     "C1_georeference": "bloquant",
+     "C2_bandes_rgb": "ok",
+     "C3_resolution": "a_pretraiter",
+     "C4_radiometrie": "ok",
+     "C5_couverture": "ok",
+     "C6_declaration": "ok",
+     "C7_plausibilite_spectrale": "non_verifiable"
+    }
+   ],
+   "paire": {}
+  },
+  {
+   "scenario": "Photo DJI brute déclarée « feuille »",
+   "fichiers": [
+    "data/crownsdb/OliveTreeCrownsDb A High-Resolution UAV Dataset for Detection and Segmentation in Agricultural Computer Vision/OliveTreeCrownsDb/1x1/Images/DJI_0364.JPG"
+   ],
+   "types_declares": [
+    "photo_feuille_branche"
+   ],
+   "types_detectes": [
+    "drone_image_brute"
+   ],
+   "coherence": [
+    "contradictoire"
+   ],
+   "route": "REJET",
+   "motifs": [
+    "déclaration contradictoire avec les métadonnées"
+   ],
+   "controles": [
+    {
+     "C0_type": "bloquant",
+     "C1_georeference": "bloquant",
+     "C2_bandes_rgb": "ok",
+     "C3_resolution": "a_pretraiter",
+     "C4_radiometrie": "ok",
+     "C5_couverture": "ok",
+     "C6_declaration": "bloquant",
+     "C7_plausibilite_spectrale": "non_verifiable"
+    }
+   ],
+   "paire": {}
+  },
+  {
+   "scenario": "Tuile JPEG déclarée « photo d'arbre au sol »",
+   "fichiers": [
+    "data/crownsdb/OliveTreeCrownsDb A High-Resolution UAV Dataset for Detection and Segmentation in Agricultural Computer Vision/OliveTreeCrownsDb/3x3/Images/DJI_0364_3x3_0_0.jpg"
+   ],
+   "types_declares": [
+    "photo_sol_arbre"
+   ],
+   "types_detectes": [
+    "photo_non_georeferencee"
+   ],
+   "coherence": [
+    "non_verifiable"
+   ],
+   "route": "MODELE_SPECIALISE_NECESSAIRE",
+   "modele_requis": "futur modèle « photo d'arbre au sol » (état visuel de l'arbre)",
+   "motifs": [
+    "DJI_0364_3x3_0_0.jpg : type photo_sol_arbre"
+   ],
+   "controles": [
+    {
+     "C0_type": "bloquant",
+     "C1_georeference": "bloquant",
+     "C2_bandes_rgb": "ok",
+     "C3_resolution": "bloquant",
+     "C4_radiometrie": "ok",
+     "C5_couverture": "ok",
+     "C6_declaration": "ok",
+     "C7_plausibilite_spectrale": "non_verifiable"
+    }
+   ],
+   "paire": {}
+  },
+  {
+   "scenario": "Rendu MNT déclaré « satellite RGB »",
+   "fichiers": [
+    "data/crownsdb/OliveTreeCrownsDb A High-Resolution UAV Dataset for Detection and Segmentation in Agricultural Computer Vision/OliveTreeCrownsDb/Other File/DEM_Meknas.tif"
+   ],
+   "types_declares": [
+    "satellite_rgb"
+   ],
+   "types_detectes": [
+    "rendu_cartographique"
+   ],
+   "coherence": [
+    "contradictoire"
+   ],
+   "route": "REJET",
+   "motifs": [
+    "déclaration contradictoire avec les métadonnées"
+   ],
+   "controles": [
+    {
+     "C0_type": "bloquant",
+     "C1_georeference": "a_pretraiter",
+     "C2_bandes_rgb": "ok",
+     "C3_resolution": "a_pretraiter",
+     "C4_radiometrie": "ok",
+     "C5_couverture": "ok",
+     "C6_declaration": "bloquant",
+     "C7_plausibilite_spectrale": "non_verifiable"
+    }
+   ],
+   "paire": {}
+  },
+  {
+   "scenario": "Image OQDS déclarée « orthomosaïque drone »",
+   "fichiers": [
+    "data/raw/repository/raster_data/2019_WV2_RGB.tif"
+   ],
+   "types_declares": [
+    "drone_orthomosaique_rgb"
+   ],
+   "types_detectes": [
+    "satellite_rgb"
+   ],
+   "coherence": [
+    "contradictoire"
+   ],
+   "route": "REJET",
+   "motifs": [
+    "déclaration contradictoire avec les métadonnées"
+   ],
+   "controles": [
+    {
+     "C0_type": "bloquant",
+     "C1_georeference": "ok",
+     "C2_bandes_rgb": "ok",
+     "C3_resolution": "ok",
+     "C4_radiometrie": "ok",
+     "C5_couverture": "ok",
+     "C6_declaration": "bloquant",
+     "C7_plausibilite_spectrale": "non_verifiable"
+    }
+   ],
+   "paire": {}
+  }
+ ]
+}

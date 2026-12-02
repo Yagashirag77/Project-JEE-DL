@@ -1,0 +1,30 @@
+{
+  "seuil": 0.718514084815979,
+  "G1_noir_max": 0.2,
+  "G2_dlum_bloc": [
+    -24.991726240234378,
+    21.3184297949219
+  ],
+  "G3_demi_bande": 0.21224740147590637,
+  "G3_bande": [
+    0.506266713142395,
+    0.930761456489563
+  ],
+  "G4_taux_alerte_lot": [
+    0.01291238943766544,
+    0.07747433662599264
+  ],
+  "taux_alerte_validation": 0.03873716831299632,
+  "arbres_test": 10205,
+  "alertes_totales": 473,
+  "precision_alertes_totales": 0.36152219873150104,
+  "alertes_automatiques_sans_garde_fou": 36,
+  "precision_automatiques": 0.7222222222222222,
+  "alertes_retenues_pour_verification": 437,
+  "precision_retenues": 0.3318077803203661,
+  "arbres_concernes_par_un_garde_fou": 1988,
+  "taux_alerte_lot_test": 0.04634982851543361,
+  "alertes_fortes_score_sup_bande": 36,
+  "precision_alertes_fortes": 0.7222222222222222,
+  "rappel_alertes_fortes": 0.10970464135021098
+}

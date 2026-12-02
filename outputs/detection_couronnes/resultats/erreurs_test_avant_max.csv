@@ -1,0 +1,4 @@
+modele,fp_doublon,fp_localisation,fp_fond,fn_total,fn_touchant_bord,gt_touchant_bord,gt_total
+reference,47,370,1549,474,313,419,679
+yolo11n,2,21,29,168,137,419,679
+frcnn_mnv3,0,24,47,131,113,419,679

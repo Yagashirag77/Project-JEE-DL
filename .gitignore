@@ -13,3 +13,41 @@ data/
 *.aux
 *.log
 *.out
+
+# Application OliveSmart (Étape 2) : données d exécution locales
+storage/
+services/backend-springboot/target/
+services/backend-springboot/h2-data/
+
+# Données marocaines (validation externe) : volumineuses, licences restrictives
+donnees_maroc/
+
+# Documents rédigés (rapports, explications) : gardés en local, décrits dans le README
+*.pdf
+*.docx
+*.doc
+*.pptx
+~$*
+outputs/rapport_v3/
+outputs/corrections_rapport/
+
+# Poids lourds ou téléchargeables (GitHub refuse les fichiers de plus de 100 Mo)
+outputs/detection_couronnes/poids_coco/
+outputs/detection_couronnes/modeles/frcnn_*.pt
+outputs/detection_couronnes/modeles/**/last.pt
+outputs/detection_couronnes/modeles/**/*_batch*.jpg
+
+# Images et inventaires marocains dérivés (droits d'usage à vérifier) et caches de calcul
+outputs/validation_maroc/
+outputs/architecture_multisource/figures/
+outputs/architecture_multisource/phase2/
+
+# Fichiers de travail temporaires
+outputs/integration_yolo/sauvegarde_avant/
+outputs/deep_learning_final/verification/archive_*/
+outputs/recalage_oqds_experimental/cache_*.csv
+*.db
+*.orig
+.pytest_cache/
+.impeccable/
+.github/modernize/

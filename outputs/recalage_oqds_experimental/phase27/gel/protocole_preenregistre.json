@@ -1,0 +1,62 @@
+{
+ "date": "2026-11-26 06:30",
+ "statut": "PRÉ-ENREGISTRÉ avant tout entraînement et tout calcul sur le Test de la phase 2.7",
+ "correction": {
+  "fichier": "gel/correction_par_arbre.csv",
+  "sha256": "469fc0d9d86841ae940e73a978c32c38eec0727ad4a3b2b50dccb1c5f559f08b"
+ },
+ "arbres_evalues": "arbres utilisables éligibles (colonne eligible) ; mêmes arbres pour A, B, C, D dans chaque partition",
+ "architecture_hyperparametres": "v2_p32_bce de frozen_choices.json (improved_v1), code importé de train_improved.py, inchangé",
+ "graines": [
+  20261106,
+  20262106,
+  20263106,
+  20264106,
+  20265106
+ ],
+ "normalisation": "recalculée sur le Train de chaque condition entraînée (règle historique : Train seulement, fenêtre 32×32) ; A et B utilisent la normalisation du modèle historique",
+ "selection": "early stopping sur PR-AUC Validation (règle historique), aucune sélection sur Test",
+ "seuil": "pour CHAQUE condition : seuil F1-optimal de l'ensemble (moyenne des 5 graines) sur la Validation éligible de cette condition ; A est aussi rapporté au seuil officiel 0.718514 pour référence",
+ "test": "calculé une seule fois, après écriture de resultats/seuils_geles.json",
+ "intervalles": "bootstrap de blocs spatiaux de 250 m (spatial_block historique), 1000 tirages, graine 20261106 ; sensibilité : blocs de 1 km",
+ "comparaisons_appariees": [
+  "B-A",
+  "C-A",
+  "C-B",
+  "D-A",
+  "C-D"
+ ],
+ "effet_du_recalage": "C − D (même protocole d'entraînement, mêmes arbres, seule la géométrie de 2021 diffère)",
+ "criteres_verdict": {
+  "1_recalage_prometteur": "IC95 de Δ PR-AUC (C − D, blocs 250 m) > 0 ET Δ PR-AUC (Cp − Ap, partition 1 km) > 0",
+  "3_non_benefique": "borne haute de l'IC95 de Δ PR-AUC (C − D) < +0,02 ET Δ PR-AUC (Cp − Ap) ≤ 0",
+  "2_effet_incertain": "tous les autres cas"
+ },
+ "partition_1km": {
+  "regle": "StratifiedGroupKFold(7, shuffle, graine 20261106) sur blocs de 1 km des arbres éligibles ; test = premier pli avec les deux classes, validation = suivant",
+  "pli_test": 0,
+  "pli_val": 1,
+  "resume": [
+   {
+    "split_1km": "test",
+    "arbres": 9212,
+    "positifs": 189,
+    "blocs": 4
+   },
+   {
+    "split_1km": "train",
+    "arbres": 45335,
+    "positifs": 1149,
+    "blocs": 26
+   },
+   {
+    "split_1km": "val",
+    "arbres": 8776,
+    "positifs": 206,
+    "blocs": 4
+   }
+  ],
+  "statut": "analyse de SENSIBILITÉ (mêmes données, test historique déjà consulté) ; PAS une évaluation indépendante"
+ },
+ "avertissement": "Le Test historique a déjà été consulté à l'Étape 1 ; aucun résultat de cette phase ne constitue une confirmation indépendante."
+}

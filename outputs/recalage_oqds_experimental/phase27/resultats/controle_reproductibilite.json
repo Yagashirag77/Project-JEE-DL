@@ -1,0 +1,11 @@
+{
+ "normalisation_identique": true,
+ "epoques_historique": 14,
+ "epoques_reentrainement": 14,
+ "best_val_pr_auc_historique": 0.2929581145165498,
+ "best_val_pr_auc_reentrainement": 0.2929581145165498,
+ "ecart_max_val_pr_auc_par_epoque": 0.0,
+ "ecart_max_poids": 0.0,
+ "duree_s": 861.4,
+ "reproduit_bit_pour_bit": true
+}

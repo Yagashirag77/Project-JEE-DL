@@ -1,0 +1,14 @@
+{
+  "G5_regle": "pic >= 0,08 et decalage > 1 px",
+  "arbres_signales": 0,
+  "part_test": 0.0,
+  "arbres_recalage_non_verifiable": 1064,
+  "part_non_verifiable": 0.10426261636452719,
+  "precision_alertes_non_verifiables": 0.5154639175257731,
+  "corrections_appliquees": 0,
+  "positifs_signales": 0,
+  "alertes_signalees": 0,
+  "precision_alertes_signalees": null,
+  "precision_alertes_autres": 0.36152219873150104,
+  "decisions_modifiees_par_correction": 0
+}

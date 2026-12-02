@@ -1,0 +1,15 @@
+{
+ "modele": "reference_indice_couronne",
+ "indice": "desaturation",
+ "seuil_otsu_train": 0.326171875,
+ "seuils_otsu_train": {
+  "desaturation": 0.326171875,
+  "anti_exg": -0.5292955636978149
+ },
+ "sigma": 3.0,
+ "dmin_demi_px": 60,
+ "k_boite": 1.4,
+ "grille": 24,
+ "critere": "mAP@0.5:0.95 Validation",
+ "duree_s": 236.2021632998949
+}

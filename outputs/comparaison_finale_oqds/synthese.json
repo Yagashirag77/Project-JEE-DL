@@ -1,0 +1,171 @@
+{
+ "avertissement": "Le Test historique a déjà été consulté (Étape 1, improved_v1, expériences) : aucun résultat n'est une confirmation indépendante.",
+ "C_moins_D_par_graine_pr_auc": {
+  "valeurs": [
+   0.1178,
+   -0.0261,
+   -0.0388,
+   0.0415,
+   -0.0322
+  ],
+  "moyenne": 0.0124,
+  "ecart_type": 0.0672,
+  "graines_positives": 2
+ },
+ "partition_1km": {
+  "n_test": 9212,
+  "positifs_test": 189,
+  "blocs": 4,
+  "tirages_valides": 1000,
+  "ic95": {
+   "Ap": {
+    "pr_auc": [
+     0.1311,
+     0.6616
+    ],
+    "roc_auc": [
+     0.8963,
+     0.9645
+    ],
+    "f1": [
+     0.0896,
+     0.5852
+    ]
+   },
+   "Cp": {
+    "pr_auc": [
+     0.1522,
+     0.507
+    ],
+    "roc_auc": [
+     0.9093,
+     0.9328
+    ],
+    "f1": [
+     0.1151,
+     0.4428
+    ]
+   }
+  },
+  "difference_Cp-Ap": {
+   "pr_auc": {
+    "observe": -0.0792,
+    "ic95": [
+     -0.1584,
+     0.0381
+    ]
+   },
+   "roc_auc": {
+    "observe": -0.0105,
+    "ic95": [
+     -0.035,
+     0.0151
+    ]
+   },
+   "f1": {
+    "observe": -0.0657,
+    "ic95": [
+     -0.1425,
+     0.0771
+    ]
+   }
+  }
+ },
+ "selon_decalage": [
+  {
+   "decalage_px": "[0, 6)",
+   "arbres": 1756,
+   "positifs": 3,
+   "blocs": 23
+  },
+  {
+   "decalage_px": "[6, 10)",
+   "arbres": 2539,
+   "positifs": 50,
+   "blocs": 33,
+   "A_pr_auc": 0.4753,
+   "A_roc_auc": 0.9593,
+   "B_pr_auc": 0.5601,
+   "B_roc_auc": 0.9714,
+   "C_pr_auc": 0.4964,
+   "C_roc_auc": 0.9657,
+   "D_pr_auc": 0.4445,
+   "D_roc_auc": 0.9623,
+   "C-D_pr_auc": 0.0519,
+   "C-D_ic95": [
+    -0.1231,
+    0.3464
+   ],
+   "B-A_pr_auc": 0.0848,
+   "B-A_ic95": [
+    0.0015,
+    0.1922
+   ],
+   "C-A_pr_auc": 0.0211,
+   "C-A_ic95": [
+    -0.2468,
+    0.4231
+   ]
+  },
+  {
+   "decalage_px": "[10, 14)",
+   "arbres": 1762,
+   "positifs": 68,
+   "blocs": 31,
+   "A_pr_auc": 0.5111,
+   "A_roc_auc": 0.9478,
+   "B_pr_auc": 0.3626,
+   "B_roc_auc": 0.9311,
+   "C_pr_auc": 0.3321,
+   "C_roc_auc": 0.9276,
+   "D_pr_auc": 0.5757,
+   "D_roc_auc": 0.9573,
+   "C-D_pr_auc": -0.2436,
+   "C-D_ic95": [
+    -0.4258,
+    -0.1046
+   ],
+   "B-A_pr_auc": -0.1485,
+   "B-A_ic95": [
+    -0.3099,
+    -0.0319
+   ],
+   "C-A_pr_auc": -0.179,
+   "C-A_ic95": [
+    -0.3563,
+    -0.0829
+   ]
+  },
+  {
+   "decalage_px": "[14, ∞)",
+   "arbres": 2740,
+   "positifs": 65,
+   "blocs": 27,
+   "A_pr_auc": 0.5237,
+   "A_roc_auc": 0.9644,
+   "B_pr_auc": 0.6344,
+   "B_roc_auc": 0.972,
+   "C_pr_auc": 0.7576,
+   "C_roc_auc": 0.9715,
+   "D_pr_auc": 0.5763,
+   "D_roc_auc": 0.9656,
+   "C-D_pr_auc": 0.1813,
+   "C-D_ic95": [
+    -0.0192,
+    0.329
+   ],
+   "B-A_pr_auc": 0.1107,
+   "B-A_ic95": [
+    -0.0631,
+    0.1793
+   ],
+   "C-A_pr_auc": 0.2339,
+   "C-A_ic95": [
+    -0.025,
+    0.3927
+   ]
+  }
+ ],
+ "verdict_preenregistre_phase27": "2 — Effet incertain, nouvelles données nécessaires",
+ "controle_A": 1.360595702770695e-07
+}

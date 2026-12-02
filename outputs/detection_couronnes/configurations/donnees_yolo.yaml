@@ -1,0 +1,6 @@
+path: C:/Users/Microsoft/Desktop/Project-JEE_DL/data/processed/runs/couronnes_6x6
+train: images/train
+val: images/val
+test: images/test
+names:
+  0: couronne_olivier

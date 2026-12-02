@@ -1,0 +1,11 @@
+{
+  "delta_vs_original": {
+    "delta_pr_auc_mean": 0.25349438161078713,
+    "lo": 0.0588769104739777,
+    "hi": 0.3782622786760522,
+    "p_improvement": 1.0,
+    "n_boot_valid": 993
+  },
+  "chosen": "v2_p32_bce",
+  "total_minutes": 263.33253850500137
+}

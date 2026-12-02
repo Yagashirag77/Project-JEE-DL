@@ -1,0 +1,40 @@
+{
+  "mention": "Données OQDS (Italie) déjà utilisées à l'Étape 1 — démonstration technique, pas une validation externe.",
+  "api": "http://localhost:8081",
+  "exploitation": 1,
+  "bilans": {
+    "A": {
+      "analyse": 1,
+      "statut": "TERMINEE",
+      "statutLot": "ACCEPTE",
+      "decisionsExploitables": true,
+      "arbres": 10199,
+      "alertes": 449,
+      "alertes_fortes": 36,
+      "non_evaluables": 1715,
+      "taux_alerte_lot": 0.04637709579370527,
+      "seuil": 0.718514084815979,
+      "parCategorie": {
+        "alerte": 449,
+        "non_alerte": 8035,
+        "non_evaluable": 1715,
+        "suspendu": 0
+      },
+      "arbres_compares_etape1": 10199,
+      "ecart_max_score_vs_etape1": 1.4991455077328908e-07
+    },
+    "B": {
+      "analyse": 2,
+      "statut": "TERMINEE",
+      "statutLot": "SUSPENDU",
+      "decisionsExploitables": false,
+      "arbres": 1688,
+      "alertes_affichees": 0,
+      "taux_alerte_lot": 0.13507109004739337,
+      "categories_presentes": [
+        "suspendu"
+      ],
+      "message_lot": "Lot suspendu par le garde-fou G4 : aucune décision automatique n'est valable. decision_hors_G4 n'est qu'une indication à vérifier."
+    }
+  }
+}

@@ -1,0 +1,16 @@
+# Base PostgreSQL optionnelle pour OliveSmart (par défaut, Spring Boot utilise une base H2 fichier).
+# Lancement : docker compose -f services/docker-compose.yml up -d
+# Puis      : java -jar ... --spring.profiles.active=postgres
+services:
+  postgres:
+    image: postgres:16-alpine
+    environment:
+      POSTGRES_DB: olivesmart
+      POSTGRES_USER: olivesmart
+      POSTGRES_PASSWORD: olivesmart
+    ports:
+      - "5433:5432"
+    volumes:
+      - olivesmart-pg:/var/lib/postgresql/data
+volumes:
+  olivesmart-pg:

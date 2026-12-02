@@ -1,0 +1,8 @@
+{
+ "duree_entrainement_s_jusqu_epoque_10": 18758.942013400025,
+ "epoques_journalisees": 10,
+ "interruption": "processus arrêté vers l'époque 11 (mémoire système insuffisante), non relancé",
+ "meilleure_epoque": 9,
+ "val_map50_95": 0.6371434628427728,
+ "sha256_checkpoint": "73905d5ced5f5914f76a42189fb102c180596f85d615193a3abd0817f71d56ba"
+}

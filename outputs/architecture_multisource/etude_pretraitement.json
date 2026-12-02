@@ -1,0 +1,241 @@
+{
+ "normalisation_OQDS_attendue": {
+  "mean": [
+   0.5994,
+   0.6177,
+   0.5749
+  ],
+  "std": [
+   0.2724,
+   0.2635,
+   0.2784
+  ]
+ },
+ "oqds_extrait_300m": {
+  "moyenne_RGB_0_1": [
+   0.6623,
+   0.696,
+   0.6544
+  ],
+  "ecart_type_RGB_0_1": [
+   0.2324,
+   0.2113,
+   0.2411
+  ],
+  "nettete_laplacien": 40.724
+ },
+ "fkih_ben_salah": {
+  "drone": {
+   "fichier": "donnees_maroc/extrait/olea_pred/FBS images/fbs_drone_sr.tif",
+   "bandes_fichier": [
+    "B",
+    "G",
+    "R",
+    "RE",
+    "NIR"
+   ],
+   "bandes_lues_par_le_coeur_actuel": [
+    "B",
+    "G",
+    "R"
+   ],
+   "inversion_rouge_bleu_dans_le_coeur_actuel": true,
+   "resolution_native_m": 0.0226,
+   "facteur_reduction_vers_0_5m": 22.1,
+   "actuel": {
+    "moyenne_RGB_0_1": [
+     0.3617,
+     0.3335,
+     0.2948
+    ],
+    "ecart_type_RGB_0_1": [
+     0.1282,
+     0.132,
+     0.1501
+    ],
+    "part_pixels_satures_255": 0.0,
+    "valeur_max": 197
+   },
+   "propose_moyenne": {
+    "moyenne_RGB_0_1": [
+     0.199,
+     0.2254,
+     0.2442
+    ],
+    "ecart_type_RGB_0_1": [
+     0.3004,
+     0.3198,
+     0.339
+    ],
+    "etirement_reflectance": [
+     0.0,
+     0.5713
+    ],
+    "nettete_laplacien": 20.747
+   },
+   "propose_bilineaire": {
+    "nettete_laplacien": 15.547,
+    "ecart_moyen_absolu_vs_moyenne_0_255": 1.48
+   }
+  },
+  "MN6": {
+   "fichier": "donnees_maroc/extrait/olea_pred/FBS images/fbs_m6_sr.tif",
+   "bandes_fichier": [
+    "B",
+    "G",
+    "R",
+    "NIR"
+   ],
+   "bandes_lues_par_le_coeur_actuel": [
+    "B",
+    "G",
+    "R"
+   ],
+   "inversion_rouge_bleu_dans_le_coeur_actuel": true,
+   "resolution_native_m": 0.5065,
+   "facteur_reduction_vers_0_5m": 1.0,
+   "actuel": {
+    "moyenne_RGB_0_1": [
+     0.0741,
+     0.0535,
+     0.0508
+    ],
+    "ecart_type_RGB_0_1": [
+     0.0379,
+     0.0253,
+     0.0218
+    ],
+    "part_pixels_satures_255": 0.0,
+    "valeur_max": 53
+   },
+   "propose_moyenne": {
+    "moyenne_RGB_0_1": [
+     0.4612,
+     0.4168,
+     0.538
+    ],
+    "ecart_type_RGB_0_1": [
+     0.1623,
+     0.186,
+     0.2723
+    ],
+    "etirement_reflectance": [
+     0.0648,
+     0.2037
+    ],
+    "nettete_laplacien": 27.41
+   },
+   "propose_bilineaire": {
+    "nettete_laplacien": 27.404,
+    "ecart_moyen_absolu_vs_moyenne_0_255": 0.07
+   }
+  }
+ },
+ "settat": {
+  "drone": {
+   "fichier": "donnees_maroc/extrait/satellite_drone/OLEA_PRED_scripts/rast/stt_drone_sr.tif",
+   "bandes_fichier": [
+    "B",
+    "G",
+    "R",
+    "RE",
+    "NIR"
+   ],
+   "bandes_lues_par_le_coeur_actuel": [
+    "B",
+    "G",
+    "R"
+   ],
+   "inversion_rouge_bleu_dans_le_coeur_actuel": true,
+   "resolution_native_m": 0.0221,
+   "facteur_reduction_vers_0_5m": 22.6,
+   "actuel": {
+    "moyenne_RGB_0_1": [
+     0.1936,
+     0.1912,
+     0.1842
+    ],
+    "ecart_type_RGB_0_1": [
+     0.1407,
+     0.1411,
+     0.137
+    ],
+    "part_pixels_satures_255": 0.0,
+    "valeur_max": 209
+   },
+   "propose_moyenne": {
+    "moyenne_RGB_0_1": [
+     0.3244,
+     0.341,
+     0.3882
+    ],
+    "ecart_type_RGB_0_1": [
+     0.2528,
+     0.2623,
+     0.2598
+    ],
+    "etirement_reflectance": [
+     0.0235,
+     0.5975
+    ],
+    "nettete_laplacien": 88.074
+   },
+   "propose_bilineaire": {
+    "nettete_laplacien": 68.076,
+    "ecart_moyen_absolu_vs_moyenne_0_255": 5.86
+   }
+  },
+  "MN6": {
+   "fichier": "donnees_maroc/extrait/satellite_drone/OLEA_PRED_scripts/rast/stt_m6_sr.tif",
+   "bandes_fichier": [
+    "B",
+    "G",
+    "R",
+    "NIR"
+   ],
+   "bandes_lues_par_le_coeur_actuel": [
+    "B",
+    "G",
+    "R"
+   ],
+   "inversion_rouge_bleu_dans_le_coeur_actuel": true,
+   "resolution_native_m": 0.5127,
+   "facteur_reduction_vers_0_5m": 1.0,
+   "actuel": {
+    "moyenne_RGB_0_1": [
+     0.0377,
+     0.0393,
+     0.0418
+    ],
+    "ecart_type_RGB_0_1": [
+     0.033,
+     0.0292,
+     0.0269
+    ],
+    "part_pixels_satures_255": 0.0,
+    "valeur_max": 164
+   },
+   "propose_moyenne": {
+    "moyenne_RGB_0_1": [
+     0.4331,
+     0.3282,
+     0.2342
+    ],
+    "ecart_type_RGB_0_1": [
+     0.1596,
+     0.1657,
+     0.1853
+    ],
+    "etirement_reflectance": [
+     0.0741,
+     0.2279
+    ],
+    "nettete_laplacien": 31.797
+   },
+   "propose_bilineaire": {
+    "nettete_laplacien": 31.693,
+    "ecart_moyen_absolu_vs_moyenne_0_255": 0.12
+   }
+  }
+ }
+}

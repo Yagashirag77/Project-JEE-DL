@@ -15,3 +15,13 @@ pillow
 jupyter
 nbformat
 nbclient
+psutil
+onnx
+onnxruntime
+optuna
+# Application OliveSmart (services/) : voir services/README.md et services/inference_api/requirements.txt
+fastapi
+uvicorn
+requests
+httpx
+pytest

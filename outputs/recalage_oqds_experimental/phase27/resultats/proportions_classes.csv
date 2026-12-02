@@ -1,0 +1,10 @@
+partition,ensemble,arbres,positifs,prevalence,blocs_250m
+train,avant_exclusion,51425,1541,0.03,258
+train,eligibles,45232,1092,0.0241,241
+train,exclus,6193,449,0.0725,210
+val,avant_exclusion,10326,291,0.0282,53
+val,eligibles,9294,266,0.0286,49
+val,exclus,1032,25,0.0242,51
+test,avant_exclusion,10205,237,0.0232,52
+test,eligibles,8797,186,0.0211,48
+test,exclus,1408,51,0.0362,46

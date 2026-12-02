@@ -1,0 +1,21 @@
+{
+  "python": "3.12.13",
+  "plateforme": "Windows-11-10.0.26300-SP0",
+  "processeur": "Intel64 Family 6 Model 183 Stepping 1, GenuineIntel",
+  "torch": "2.15.0",
+  "torchvision": "0.29.2",
+  "onnx": "1.23.2",
+  "onnxruntime": "1.32.0",
+  "ultralytics": "8.4.219",
+  "numpy": "2.5.4",
+  "pandas": "3.1.1",
+  "scikit-learn": "1.9.1",
+  "rasterio": "1.5.2",
+  "geopandas": "1.2.0",
+  "opencv-python": "5.1.0.95",
+  "Pillow": "13.0.0",
+  "scipy": "1.18.1",
+  "matplotlib": "3.11.2",
+  "optuna": "5.1.0",
+  "pyproj": "3.8.0"
+}

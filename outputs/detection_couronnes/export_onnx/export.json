@@ -1,0 +1,68 @@
+{
+ "modele": "yolo11n",
+ "fichier": "outputs\\detection_couronnes\\export_onnx\\couronnes_yolo11n.onnx",
+ "sha256": "78c194752c7a9bbc1dd987d709d7385b56a032f0362c62f84afd46286a0798a2",
+ "taille_mo": 10.13,
+ "seuil_score_valide": 0.3945100000000001,
+ "interface_onnx": {
+  "entrees": [
+   [
+    "images",
+    [
+     1,
+     3,
+     640,
+     640
+    ],
+    "tensor(float)"
+   ]
+  ],
+  "sorties": [
+   [
+    "output0",
+    [
+     1,
+     5,
+     8400
+    ],
+    "tensor(float)"
+   ]
+  ]
+ },
+ "controle_equivalence_pt_onnx": {
+  "tuiles_validation": 20,
+  "meme_nombre_boites": 19,
+  "iou_min_entre_boites_appariees": 0.5004971027374268,
+  "seuil_controle": 0.25,
+  "tenseur_identique_ecart_abs_max": 0.001007080078125,
+  "validation_complete": {
+   "pytorch": {
+    "map50": 0.9036584371656129,
+    "map50_95": 0.6631163953544512,
+    "map75": 0.787459227672544,
+    "n_gt": 1004,
+    "precision": 0.9552572706935123,
+    "rappel": 0.850597609561753,
+    "f1": 0.8998946259220232,
+    "vp": 854,
+    "fp": 40,
+    "fn": 150,
+    "seuil_score": 0.3945
+   },
+   "onnx": {
+    "map50": 0.9064980105531014,
+    "map50_95": 0.6639740014954492,
+    "map75": 0.7900628862057968,
+    "n_gt": 1004,
+    "precision": 0.955456570155902,
+    "rappel": 0.8545816733067729,
+    "f1": 0.9022082018927444,
+    "vp": 858,
+    "fp": 40,
+    "fn": 146,
+    "seuil_score": 0.3945
+   }
+  },
+  "note": "Le contr\u00f4le \u00e0 20 tuiles compare PyTorch en letterbox rectangulaire (640x448, mode Ultralytics par d\u00e9faut) \u00e0 ONNX en entr\u00e9e fixe 640x640 : petites diff\u00e9rences de bo\u00eetes pr\u00e8s du seuil. A entr\u00e9e identique, les sorties brutes co\u00efncident (\u00e9cart ci-dessus)."
+ }
+}

@@ -1,0 +1,20 @@
+{
+ "architecture": "fasterrcnn_mobilenet_v3_large_fpn",
+ "poids": "COCO_V1 (torchvision)",
+ "min_size": 608,
+ "max_size": 912,
+ "epochs": 24,
+ "patience": 6,
+ "batch": 4,
+ "optimizer": "SGD",
+ "lr": 0.01,
+ "momentum": 0.9,
+ "weight_decay": 0.0001,
+ "warmup_iters": 200,
+ "lr_schedule": "cosinus",
+ "augmentation": "flips horizontal/vertical p=0,5 + gain/biais radiom\u00e9trique \u00b110 %",
+ "box_detections_per_img": 100,
+ "box_score_thresh": 0.001,
+ "seed": 20261126,
+ "threads": 12
+}

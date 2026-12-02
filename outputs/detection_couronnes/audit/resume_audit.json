@@ -1,0 +1,219 @@
+{
+ "racine": "data\\crownsdb\\OliveTreeCrownsDb A High-Resolution UAV Dataset for Detection and Segmentation in Agricultural Computer Vision\\OliveTreeCrownsDb",
+ "images_avec_couronnes_par_echelle": {
+  "1x1": 46,
+  "3x3": 388,
+  "6x6": 1471,
+  "9x9": 3177
+ },
+ "images_sans_couronne_par_echelle": {
+  "3x3": 26,
+  "6x6": 185,
+  "9x9": 549
+ },
+ "illisibles": 0,
+ "dimensions_par_echelle": {
+  "1x1": "{(5472.0, 3648.0, 'RGB'): 46}",
+  "3x3": "{(1824.0, 1216.0, 'RGB'): 388}",
+  "6x6": "{(912.0, 608.0, 'RGB'): 1471}",
+  "9x9": "{(608.0, 405.0, 'RGB'): 3177}"
+ },
+ "boites_yolo_par_echelle": {
+  "1x1": 6373,
+  "3x3": 7322,
+  "6x6": 9056,
+  "9x9": 10724
+ },
+ "boites_voc_par_echelle": {
+  "1x1": 6373,
+  "3x3": 7322,
+  "6x6": 9056,
+  "9x9": 10724
+ },
+ "images_sans_yolo": 0,
+ "images_sans_voc": 0,
+ "images_avec_0_boite": 0,
+ "ecarts_nombre_yolo_voc": 0,
+ "concordance_yolo_voc_iou_min_global": 0.746,
+ "annotations_orphelines": 2,
+ "classes_yolo": [
+  "0"
+ ],
+ "classes_voc": [
+  "0"
+ ],
+ "boites_hors_image": 0,
+ "boites_taille_nulle": 0,
+ "paires_quasi_doublons_iou_0_9": 5,
+ "fichiers_images_identiques_sha256": 0,
+ "voc_filename_incoherent": 0,
+ "photos_sources": 46,
+ "vol": {
+  "date": "2021:04:27 16:00:07 → 2021:04:27 16:02:46",
+  "altitude_relative_m": [
+   60.85,
+   61.35
+  ],
+  "gsd_cm": [
+   1.66,
+   1.673
+  ],
+  "tangage_deg": [
+   -90.0,
+   -89.9
+  ],
+  "rtk_std_max_m": 0.01261
+ },
+ "taille_boites_px_mediane_par_echelle": {
+  "1x1": {
+   "largeur_px": 157.0,
+   "hauteur_px": 154.0
+  },
+  "3x3": {
+   "largeur_px": 154.0,
+   "hauteur_px": 148.0
+  },
+  "6x6": {
+   "largeur_px": 148.0,
+   "hauteur_px": 140.0
+  },
+  "9x9": {
+   "largeur_px": 143.0,
+   "hauteur_px": 129.0
+  }
+ },
+ "part_boites_touchant_un_bord_par_echelle": {
+  "1x1": 0.09,
+  "3x3": 0.334,
+  "6x6": 0.588,
+  "9x9": 0.741
+ },
+ "geometrie_tuiles": [
+  {
+   "echelle": "3x3",
+   "tuile": "DJI_0364_3x3_2_2.jpg",
+   "taille": "1824x1216",
+   "convention": "ligne_col",
+   "ecart_moyen_niveaux_gris": 1.12
+  },
+  {
+   "echelle": "3x3",
+   "tuile": "DJI_0367_3x3_0_0.jpg",
+   "taille": "1824x1216",
+   "convention": "ligne_col",
+   "ecart_moyen_niveaux_gris": 0.92
+  },
+  {
+   "echelle": "3x3",
+   "tuile": "DJI_0385_3x3_1_1.jpg",
+   "taille": "1824x1216",
+   "convention": "ligne_col",
+   "ecart_moyen_niveaux_gris": 1.34
+  },
+  {
+   "echelle": "3x3",
+   "tuile": "DJI_0373_3x3_0_1.jpg",
+   "taille": "1824x1216",
+   "convention": "ligne_col",
+   "ecart_moyen_niveaux_gris": 1.33
+  },
+  {
+   "echelle": "3x3",
+   "tuile": "DJI_0384_3x3_0_0.jpg",
+   "taille": "1824x1216",
+   "convention": "ligne_col",
+   "ecart_moyen_niveaux_gris": 1.03
+  },
+  {
+   "echelle": "3x3",
+   "tuile": "DJI_0405_3x3_0_1.jpg",
+   "taille": "1824x1216",
+   "convention": "ligne_col",
+   "ecart_moyen_niveaux_gris": 1.15
+  },
+  {
+   "echelle": "6x6",
+   "tuile": "DJI_0379_6x6_5_4.jpg",
+   "taille": "912x608",
+   "convention": "ligne_col",
+   "ecart_moyen_niveaux_gris": 1.13
+  },
+  {
+   "echelle": "6x6",
+   "tuile": "DJI_0382_6x6_0_4.jpg",
+   "taille": "912x608",
+   "convention": "ligne_col",
+   "ecart_moyen_niveaux_gris": 0.99
+  },
+  {
+   "echelle": "6x6",
+   "tuile": "DJI_0383_6x6_5_5.jpg",
+   "taille": "912x608",
+   "convention": "ligne_col",
+   "ecart_moyen_niveaux_gris": 0.98
+  },
+  {
+   "echelle": "6x6",
+   "tuile": "DJI_0379_6x6_2_1.jpg",
+   "taille": "912x608",
+   "convention": "ligne_col",
+   "ecart_moyen_niveaux_gris": 1.25
+  },
+  {
+   "echelle": "6x6",
+   "tuile": "DJI_0371_6x6_1_1.jpg",
+   "taille": "912x608",
+   "convention": "ligne_col",
+   "ecart_moyen_niveaux_gris": 1.19
+  },
+  {
+   "echelle": "6x6",
+   "tuile": "DJI_0393_6x6_3_3.jpg",
+   "taille": "912x608",
+   "convention": "ligne_col",
+   "ecart_moyen_niveaux_gris": 1.43
+  },
+  {
+   "echelle": "9x9",
+   "tuile": "DJI_0380_9x9_3_7.jpg",
+   "taille": "608x405",
+   "convention": "ligne_col",
+   "ecart_moyen_niveaux_gris": 1.78
+  },
+  {
+   "echelle": "9x9",
+   "tuile": "DJI_0393_9x9_3_5.jpg",
+   "taille": "608x405",
+   "convention": "ligne_col",
+   "ecart_moyen_niveaux_gris": 2.01
+  },
+  {
+   "echelle": "9x9",
+   "tuile": "DJI_0401_9x9_4_6.jpg",
+   "taille": "608x405",
+   "convention": "ligne_col",
+   "ecart_moyen_niveaux_gris": 1.85
+  },
+  {
+   "echelle": "9x9",
+   "tuile": "DJI_0395_9x9_7_4.jpg",
+   "taille": "608x405",
+   "convention": "ligne_col",
+   "ecart_moyen_niveaux_gris": 1.91
+  },
+  {
+   "echelle": "9x9",
+   "tuile": "DJI_0392_9x9_7_8.jpg",
+   "taille": "608x405",
+   "convention": "ligne_col",
+   "ecart_moyen_niveaux_gris": 1.5
+  },
+  {
+   "echelle": "9x9",
+   "tuile": "DJI_0398_9x9_6_3.jpg",
+   "taille": "608x405",
+   "convention": "ligne_col",
+   "ecart_moyen_niveaux_gris": 2.11
+  }
+ ]
+}

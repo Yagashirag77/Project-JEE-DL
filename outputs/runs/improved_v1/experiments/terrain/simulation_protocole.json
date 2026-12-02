@@ -1,0 +1,17 @@
+{
+  "arbres_test": 10205,
+  "taille_liste_moyenne": 404.0,
+  "part_arbres_visites": 0.03958843704066634,
+  "precision_alertes": 0.5637254901960783,
+  "rappel_vrai_moyen": 0.4852320675105484,
+  "rappel_estime_moyen": 0.557765235678341,
+  "biais_rappel": 0.07253316816779247,
+  "ecart_type_rappel_estime": 0.19840276488538838,
+  "ic95_rappel_premier_tirage": [
+    1.0,
+    1.0
+  ],
+  "pr_auc_vraie": 0.4855618681558391,
+  "pr_auc_ponderee_moyenne": 0.5416272603560665,
+  "pr_auc_ponderee_ecart_type": 0.07901220414520183
+}
